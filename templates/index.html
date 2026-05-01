@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900">
+    <h1 class="text-white">hello world</h1>
+    <div class="text-white">
+        {% for post in posts %}
+        <div class="border border-white border-1 w-[30%] rounded rounded-xl m-5 p-3">
+            <h1>{{post.title}}</h1>
+            <h2>{{post.author}}</h2>
+            <h2>{{post.content}}</h2>
+
+        </div>
+        {% endfor %}
+    </div>
+    <button class="bg-green-500 hover:bg-green-700 text-white px-6 py-2 rounded">
+  Submit
+</button>
+    
+</body>
+</html>
